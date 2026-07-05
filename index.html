@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NovaCart | Premium Shopping Experience</title>
+
+<meta name="description"
+content="NovaCart - Premium E-Commerce Product Catalog with Modern UI, Cart, Wishlist, Search, Filters, Routing and Responsive Design.">
+
+<meta name="keywords"
+content="NovaCart,Ecommerce,Shopping,JavaScript,HTML,CSS,Responsive,Portfolio">
+
+<meta name="author" content="Karan Singh">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- PRELOADER -->
+<!-- ========================= -->
+
+<div id="loader">
+
+<div class="loaderCircle"></div>
+
+<h1>🛒 NovaCart</h1>
+
+<p>Loading Amazing Deals...</p>
+
+</div>
+
+<!-- ========================= -->
+<!-- TOAST -->
+<!-- ========================= -->
+
+<div id="toast"></div>
+
+<!-- ========================= -->
+<!-- SCROLL TO TOP -->
+<!-- ========================= -->
+
+<button id="scrollTop">
+
+⬆️
+
+</button>
+
+<!-- ========================= -->
+<!-- NAVBAR -->
+<!-- ========================= -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+🛒 NovaCart
+
+</div>
+
+<ul class="navLinks">
+
+<li>
+
+<a href="#home">
+
+🏠 Home
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#products">
+
+🛍 Products
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#categories">
+
+🏷 Categories
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#offers">
+
+🔥 Offers
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#about">
+
+📖 About
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#contact">
+
+📞 Contact
+
+</a>
+
+</li>
+
+</ul>
+
+<div class="rightNav">
+
+<button id="themeBtn">
+
+🌙
+
+</button>
+
+<button id="wishlistBtn">
+
+❤️
+
+<span id="wishCount">
+
+0
+
+</span>
+
+</button>
+
+<button id="cartBtn">
+
+🛒
+
+<span id="cartCount">
+
+0
+
+</span>
+
+</button>
+
+</div>
+
+<div id="menuBtn">
+
+☰
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<section id="home" class="hero">
+
+<div class="heroLeft">
+
+<p class="tag">
+
+🚀 Trending Collection
+
+</p>
+
+<h1>
+
+Discover Premium
+
+<br>
+
+Shopping Experience
+
+</h1>
+
+<p>
+
+Shop thousands of premium products with amazing discounts,
+modern experience and lightning fast performance.
+
+</p>
+
+<div class="heroButtons">
+
+<button>
+
+🛍 Shop Now
+
+</button>
+
+<button>
+
+⭐ Explore Deals
+
+</button>
+
+</div>
+
+<div class="heroStats">
+
+<div>
+
+<h2>
+
+10K+
+
+</h2>
+
+<span>
+
+Products
+
+</span>
+
+</div>
+
+<div>
+
+<h2>
+
+35K+
+
+</h2>
+
+<span>
+
+Customers
+
+</span>
+
+</div>
+
+<div>
+
+<h2>
+
+4.9⭐
+
+</h2>
+
+<span>
+
+Ratings
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="heroRight">
+
+<div class="floatingCard card1">
+
+🎧
+
+<h3>
+
+Headphones
+
+</h3>
+
+<p>
+
+Starting ₹1999
+
+</p>
+
+</div>
+
+<div class="floatingCard card2">
+
+⌚
+
+<h3>
+
+Smart Watch
+
+</h3>
+
+<p>
+
+Flat 40% OFF
+
+</p>
+
+</div>
+
+<div class="floatingCard card3">
+
+📱
+
+<h3>
+
+Flagship Phones
+
+</h3>
+
+<p>
+
+Best Deals
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- SEARCH -->
+<!-- ========================= -->
+
+<section class="searchSection">
+
+<h2>
+
+🔍 Find Your Favorite Product
+
+</h2>
+
+<div class="searchContainer">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search products...">
+
+<button id="searchBtn">
+
+🔎 Search
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CATEGORY SECTION -->
+<!-- ========================= -->
+
+<section id="categories" class="categories">
+
+<h2 class="sectionTitle">
+
+🏷 Shop by Categories
+
+</h2>
+
+<p class="sectionSubTitle">
+
+Choose your favorite category and discover amazing products.
+
+</p>
+
+<div class="categoryGrid">
+
+<div class="categoryCard" data-category="all">
+
+<div class="categoryIcon">
+
+🛍
+
+</div>
+
+<h3>
+
+All Products
+
+</h3>
+
+<p>
+
+Explore everything
+
+</p>
+
+</div>
+
+<div class="categoryCard" data-category="electronics">
+
+<div class="categoryIcon">
+
+💻
+
+</div>
+
+<h3>
+
+Electronics
+
+</h3>
+
+<p>
+
+Latest gadgets
+
+</p>
+
+</div>
+
+<div class="categoryCard" data-category="mobile">
+
+<div class="categoryIcon">
+
+📱
+
+</div>
+
+<h3>
+
+Mobiles
+
+</h3>
+
+<p>
+
+Best smartphones
+
+</p>
+
+</div>
+
+<div class="categoryCard" data-category="fashion">
+
+<div class="categoryIcon">
+
+👕
+
+</div>
+
+<h3>
+
+Fashion
+
+</h3>
+
+<p>
+
+Trending styles
+
+</p>
+
+</div>
+
+<div class="categoryCard" data-category="gaming">
+
+<div class="categoryIcon">
+
+🎮
+
+</div>
+
+<h3>
+
+Gaming
+
+</h3>
+
+<p>
+
+Ultimate gaming gear
+
+</p>
+
+</div>
+
+<div class="categoryCard" data-category="audio">
+
+<div class="categoryIcon">
+
+🎧
+
+</div>
+
+<h3>
+
+Audio
+
+</h3>
+
+<p>
+
+Music everywhere
+
+</p>
+
+</div>
+
+<div class="categoryCard" data-category="home">
+
+<div class="categoryIcon">
+
+🏠
+
+</div>
+
+<h3>
+
+Home
+
+</h3>
+
+<p>
+
+Modern essentials
+
+</p>
+
+</div>
+
+<div class="categoryCard" data-category="fitness">
+
+<div class="categoryIcon">
+
+💪
+
+</div>
+
+<h3>
+
+Fitness
+
+</h3>
+
+<p>
+
+Healthy lifestyle
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FILTER SECTION -->
+<!-- ========================= -->
+
+<section class="filterSection">
+
+<h2>
+
+⚙ Filter & Sort
+
+</h2>
+
+<div class="filterContainer">
+
+<select id="categoryFilter">
+
+<option value="all">
+
+All Categories
+
+</option>
+
+<option value="electronics">
+
+Electronics
+
+</option>
+
+<option value="mobile">
+
+Mobiles
+
+</option>
+
+<option value="fashion">
+
+Fashion
+
+</option>
+
+<option value="gaming">
+
+Gaming
+
+</option>
+
+<option value="audio">
+
+Audio
+
+</option>
+
+<option value="fitness">
+
+Fitness
+
+</option>
+
+</select>
+
+<select id="priceFilter">
+
+<option value="all">
+
+Price
+
+</option>
+
+<option value="low">
+
+₹ Low to High
+
+</option>
+
+<option value="high">
+
+₹ High to Low
+
+</option>
+
+</select>
+
+<select id="ratingFilter">
+
+<option value="all">
+
+Rating
+
+</option>
+
+<option value="4">
+
+⭐ 4+
+
+</option>
+
+<option value="3">
+
+⭐ 3+
+
+</option>
+
+</select>
+
+<button id="clearFilters">
+
+🗑 Clear
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- PRODUCTS SECTION -->
+<!-- ========================= -->
+
+<section id="products" class="productsSection">
+
+<div class="productHeader">
+
+<h2>
+
+🛒 Featured Products
+
+</h2>
+
+<p>
+
+Latest arrivals picked specially for you.
+
+</p>
+
+</div>
+
+<div id="productContainer">
+
+<!-- Products will be generated by JavaScript -->
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- SPECIAL OFFERS -->
+<!-- ========================= -->
+
+<section id="offers" class="offerSection">
+
+<div class="offerBox">
+
+<h2>
+
+🔥 Mega Sale
+
+</h2>
+
+<h1>
+
+UP TO 70% OFF
+
+</h1>
+
+<p>
+
+Limited time offers on premium brands.
+
+</p>
+
+<button>
+
+🛍 Grab Deal
+
+</button>
+
+</div>
+
+<div class="offerBox">
+
+<h2>
+
+🚚 Free Delivery
+
+</h2>
+
+<h1>
+
+Above ₹999
+
+</h1>
+
+<p>
+
+Fast delivery across India.
+
+</p>
+
+<button>
+
+📦 Order Now
+
+</button>
+
+</div>
+
+<div class="offerBox">
+
+<h2>
+
+💳 Cashback
+
+</h2>
+
+<h1>
+
+Extra Rewards
+
+</h1>
+
+<p>
+
+Save more using special offers.
+
+</p>
+
+<button>
+
+💰 Claim Offer
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- WHY CHOOSE US -->
+<!-- ========================= -->
+
+<section class="featuresSection">
+
+<h2 class="sectionTitle">
+
+✨ Why Choose NovaCart?
+
+</h2>
+
+<p class="sectionSubTitle">
+
+Everything you need for an amazing shopping experience.
+
+</p>
+
+<div class="featureGrid">
+
+<div class="featureCard">
+
+<div class="featureIcon">
+
+🚚
+
+</div>
+
+<h3>
+
+Fast Delivery
+
+</h3>
+
+<p>
+
+Lightning fast shipping with real-time order tracking and secure packaging.
+
+</p>
+
+</div>
+
+<div class="featureCard">
+
+<div class="featureIcon">
+
+🔒
+
+</div>
+
+<h3>
+
+100% Secure
+
+</h3>
+
+<p>
+
+Safe checkout with encrypted payment methods and trusted protection.
+
+</p>
+
+</div>
+
+<div class="featureCard">
+
+<div class="featureIcon">
+
+💳
+
+</div>
+
+<h3>
+
+Easy Payments
+
+</h3>
+
+<p>
+
+UPI, Debit Card, Credit Card, Net Banking and Cash on Delivery.
+
+</p>
+
+</div>
+
+<div class="featureCard">
+
+<div class="featureIcon">
+
+⭐
+
+</div>
+
+<h3>
+
+Top Rated
+
+</h3>
+
+<p>
+
+Thousands of happy customers with excellent ratings and reviews.
+
+</p>
+
+</div>
+
+<div class="featureCard">
+
+<div class="featureIcon">
+
+🎁
+
+</div>
+
+<h3>
+
+Daily Offers
+
+</h3>
+
+<p>
+
+Special discounts, flash sales and exclusive member deals every day.
+
+</p>
+
+</div>
+
+<div class="featureCard">
+
+<div class="featureIcon">
+
+📞
+
+</div>
+
+<h3>
+
+24×7 Support
+
+</h3>
+
+<p>
+
+Friendly support team available anytime to help you with your orders.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- STATS -->
+<!-- ========================= -->
+
+<section class="statsSection">
+
+<div class="statCard">
+
+<h1>
+
+50K+
+
+</h1>
+
+<p>
+
+Happy Customers
+
+</p>
+
+</div>
+
+<div class="statCard">
+
+<h1>
+
+10K+
+
+</h1>
+
+<p>
+
+Premium Products
+
+</p>
+
+</div>
+
+<div class="statCard">
+
+<h1>
+
+500+
+
+</h1>
+
+<p>
+
+Top Brands
+
+</p>
+
+</div>
+
+<div class="statCard">
+
+<h1>
+
+99%
+
+</h1>
+
+<p>
+
+Positive Reviews
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- TESTIMONIALS -->
+<!-- ========================= -->
+
+<section class="testimonialSection">
+
+<h2>
+
+💬 Customer Reviews
+
+</h2>
+
+<div class="testimonialGrid">
+
+<div class="testimonialCard">
+
+<h3>
+
+⭐⭐⭐⭐⭐
+
+</h3>
+
+<p>
+
+"Beautiful UI, amazing products and super fast delivery. One of the best shopping experiences."
+
+</p>
+
+<h4>
+
+— Rahul Sharma
+
+</h4>
+
+</div>
+
+<div class="testimonialCard">
+
+<h3>
+
+⭐⭐⭐⭐⭐
+
+</h3>
+
+<p>
+
+"Product quality exceeded my expectations. Will definitely shop again."
+
+</p>
+
+<h4>
+
+— Priya Verma
+
+</h4>
+
+</div>
+
+<div class="testimonialCard">
+
+<h3>
+
+⭐⭐⭐⭐⭐
+
+</h3>
+
+<p>
+
+"Modern design, smooth animations and everything feels premium."
+
+</p>
+
+<h4>
+
+— Aman Singh
+
+</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- NEWSLETTER -->
+<!-- ========================= -->
+
+<section class="newsletterSection">
+
+<h2>
+
+📩 Join NovaCart
+
+</h2>
+
+<p>
+
+Get exclusive offers, latest product updates and exciting discounts.
+
+</p>
+
+<div class="newsletterBox">
+
+<input
+type="email"
+id="newsletterEmail"
+placeholder="Enter your email">
+
+<button id="subscribeBtn">
+
+🚀 Subscribe
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- ABOUT SECTION -->
+<!-- ========================= -->
+
+<section id="about" class="aboutSection">
+
+<h2 class="sectionTitle">
+
+📖 About NovaCart
+
+</h2>
+
+<p class="sectionSubTitle">
+
+NovaCart is a modern premium e-commerce experience designed with
+HTML, CSS and JavaScript. It focuses on beautiful UI, smooth
+animations, responsive layouts and powerful shopping features.
+
+</p>
+
+<div class="aboutGrid">
+
+<div class="aboutCard">
+
+<h3>
+
+🌍 Our Mission
+
+</h3>
+
+<p>
+
+Deliver premium products with the best shopping experience
+using modern web technologies.
+
+</p>
+
+</div>
+
+<div class="aboutCard">
+
+<h3>
+
+🚀 Our Vision
+
+</h3>
+
+<p>
+
+Build an online shopping platform that feels fast,
+simple and enjoyable for everyone.
+
+</p>
+
+</div>
+
+<div class="aboutCard">
+
+<h3>
+
+❤️ Customer First
+
+</h3>
+
+<p>
+
+Every feature inside NovaCart is designed to make
+shopping easier and more enjoyable.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FAQ -->
+<!-- ========================= -->
+
+<section class="faqSection">
+
+<h2>
+
+❓ Frequently Asked Questions
+
+</h2>
+
+<div class="faqContainer">
+
+<div class="faqItem">
+
+<button class="faqQuestion">
+
+📦 How many days does delivery take?
+
+</button>
+
+<div class="faqAnswer">
+
+<p>
+
+Usually between 2–7 business days depending on location.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="faqItem">
+
+<button class="faqQuestion">
+
+💳 Which payment methods are available?
+
+</button>
+
+<div class="faqAnswer">
+
+<p>
+
+UPI, Debit Card, Credit Card, Net Banking and Cash on Delivery.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="faqItem">
+
+<button class="faqQuestion">
+
+↩️ Can I return my product?
+
+</button>
+
+<div class="faqAnswer">
+
+<p>
+
+Yes, eligible products can be returned within 7 days.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="faqItem">
+
+<button class="faqQuestion">
+
+🛡️ Is my payment secure?
+
+</button>
+
+<div class="faqAnswer">
+
+<p>
+
+Absolutely. All payments are encrypted and secure.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CONTACT -->
+<!-- ========================= -->
+
+<section id="contact" class="contactSection">
+
+<h2>
+
+📞 Contact Us
+
+</h2>
+
+<form id="contactForm">
+
+<input
+type="text"
+placeholder="👤 Full Name"
+required>
+
+<input
+type="email"
+placeholder="📧 Email Address"
+required>
+
+<input
+type="text"
+placeholder="📱 Phone Number">
+
+<textarea
+placeholder="💬 Your Message"
+rows="6"
+required></textarea>
+
+<button type="submit">
+
+📨 Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer>
+
+<div class="footerGrid">
+
+<div>
+
+<h2>
+
+🛒 NovaCart
+
+</h2>
+
+<p>
+
+Premium shopping experience built with modern web technologies.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>
+
+Quick Links
+
+</h3>
+
+<ul>
+
+<li><a href="#home">🏠 Home</a></li>
+<li><a href="#products">🛍 Products</a></li>
+<li><a href="#offers">🔥 Offers</a></li>
+<li><a href="#about">📖 About</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>
+
+Support
+
+</h3>
+
+<ul>
+
+<li>📦 Order Tracking</li>
+<li>💳 Payments</li>
+<li>🔄 Returns</li>
+<li>📞 Help Center</li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>
+
+Follow Us
+
+</h3>
+
+<div class="socialIcons">
+
+<span>📘</span>
+<span>📷</span>
+<span>▶️</span>
+<span>🐦</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footerBottom">
+
+<p>
+
+© 2026 NovaCart • Made with ❤️ using HTML, CSS & JavaScript
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- ========================= -->
+<!-- CART DRAWER -->
+<!-- ========================= -->
+
+<aside id="cartDrawer" class="drawer">
+
+<div class="drawerHeader">
+
+<h2>
+
+🛒 Shopping Cart
+
+</h2>
+
+<button class="closeDrawer">
+
+✖
+
+</button>
+
+</div>
+
+<div id="cartItems">
+
+<!-- JavaScript -->
+
+</div>
+
+<div class="drawerFooter">
+
+<h3>
+
+Total :
+
+<span id="cartTotal">
+
+₹0
+
+</span>
+
+</h3>
+
+<button id="checkoutBtn">
+
+💳 Proceed to Checkout
+
+</button>
+
+</div>
+
+</aside>
+
+<!-- ========================= -->
+<!-- WISHLIST DRAWER -->
+<!-- ========================= -->
+
+<aside id="wishlistDrawer" class="drawer">
+
+<div class="drawerHeader">
+
+<h2>
+
+❤️ Wishlist
+
+</h2>
+
+<button class="closeDrawer">
+
+✖
+
+</button>
+
+</div>
+
+<div id="wishlistItems">
+
+<!-- JavaScript -->
+
+</div>
+
+</aside>
+
+<!-- ========================= -->
+<!-- PRODUCT DETAILS MODAL -->
+<!-- ========================= -->
+
+<div id="productModal" class="modal">
+
+<div class="modalContent">
+
+<button id="closeModal">
+
+✖
+
+</button>
+
+<div id="modalBody">
+
+<!-- JavaScript -->
+
+</div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
+
